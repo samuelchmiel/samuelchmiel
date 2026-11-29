@@ -2,8 +2,6 @@
 
 Solution Engineer at **[Dataedo](https://dataedo.com/)** · Poland, remote
 
-12+ years of building software in C#/.NET, the last 4+ at Dataedo, where I build metadata and lineage connectors and work with customers on the technical side of the product. Areas: metadata management, data lineage, data quality and data governance.
-
 ## What I do
 
 **Solution engineering**

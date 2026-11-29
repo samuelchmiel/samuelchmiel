@@ -1,27 +1,47 @@
 # Samuel Chmiel
 
-Solution Engineer at **[Dataedo](https://dataedo.com/)**, combining customer-facing technical work with hands-on product development. My areas of focus are metadata, data lineage, data quality, and data governance.
+Solution Engineer at **[Dataedo](https://dataedo.com/)** · **CDMP Associate** (DAMA International) · Poland, remote
 
-## Solution Engineering
+12+ years of building software in C#/.NET, the last 4+ at Dataedo, where I build metadata and lineage connectors and work with customers on the technical side of the product. Areas: metadata management, data lineage, data quality and data governance.
 
-- Technical evaluations, proofs of concept, demos, and RFP support.
-- Custom integrations through metadata ingestion APIs for sources without native connectors.
-- Investigating customer issues and turning feedback into product improvements, documentation, and code samples.
+## What I do
 
-## Software & Data Engineering
+**Solution engineering**
+- Technical evaluations, proofs of concept, demo environments and RFP input
+- Integrations through metadata ingestion APIs for sources without a native connector
+- Multi-technology customer issues: reproduce, find the cause, ship the fix
+- Conference demos and technical Q&A: Big Data LDN 2025 & 2026 (London), Data Science Summit 2024 (Warsaw)
 
-- Developing SaaS features with ASP.NET and Angular.
-- Building metadata and lineage connectors for databases, data warehouses, BI tools, and data pipelines.
-- Developing a custom connector framework and testing integrations in containerized environments.
+**Software & data engineering**
+- Metadata and lineage connectors for databases, data warehouses, BI tools, ETL and orchestration platforms
+- An extensibility framework for custom connectors
+- Migrating the connector catalog to the web platform, tested in containerized QA environments
+- SaaS features in ASP.NET and Angular
 
-**Stack:** C# · .NET · ASP.NET · Angular · SQL · Docker
+**Applied AI**
+- LLM APIs, RAG and AI agents, with automated evals and observability
+- Agentic development with Claude Code and Codex: clear specs, tests first, automated review and merge gates
 
-## Applied AI
+## Stack
 
-I work with LLM APIs, RAG, and AI agents, using automated evaluations to check their behavior. I use Claude Code and Codex for test-first development, code review, and verification.
+`C#` `.NET` `ASP.NET Core` `Angular` `TypeScript` `SQL` `PostgreSQL` `Docker` `Claude Code` `Codex` `MCP`
 
----
+## Certifications
+
+| | Issuer | Year |
+|---|---|---|
+| **CDMP Associate** (Data Management Fundamentals, passed at Practitioner level) | DAMA International | 2026 |
+| **10xDevs 3.0: Builder, Architect & Champion** | Przeprogramowani | 2026 |
+| **AI_devs 4: Builders** | AI_devs | 2026 |
+| **10xDevs 2.0** | Przeprogramowani | 2025 |
+| **AI_devs 3: Agents Reloaded** | AI_devs | 2025 |
+| **From Zero to Hero: REST APIs in .NET** · **Deep Dive: C#** | Dometrain | 2025 |
+| **Hacking vs. AI** · **Browser Security Model** | Sekurak Academy | 2024 |
+
+## Community
 
 Member of **[DAMA Poland](https://damapoland.org/)** and **[Data Community Podbeskidzie](https://www.meetup.com/data-community-podbeskidzie/)**.
 
-[LinkedIn](https://www.linkedin.com/in/samuelchmiel/)
+---
+
+[LinkedIn](https://www.linkedin.com/in/samuelchmiel/) · Wrocław University of Science and Technology alumnus

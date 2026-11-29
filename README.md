@@ -20,10 +20,6 @@ Solution Engineer at **[Dataedo](https://dataedo.com/)** · Poland, remote
 - LLM APIs, RAG and AI agents, with automated evals and observability
 - Agentic development with Claude Code and Codex: clear specs, tests first, automated review and merge gates
 
-## Stack
-
-`C#` `.NET` `ASP.NET Core` `Angular` `TypeScript` `SQL` `PostgreSQL` `Docker` `Claude Code` `Codex` `MCP`
-
 ## Community
 
 Member of **[DAMA Poland](https://damapoland.org/)** and **[Data Community Podbeskidzie](https://www.meetup.com/data-community-podbeskidzie/)**.

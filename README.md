@@ -32,4 +32,4 @@ Member of **[DAMA Poland](https://damapoland.org/)** and **[Data Community Podbe
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/samuelchmiel/) · Wrocław University of Science and Technology alumnus
+[LinkedIn](https://www.linkedin.com/in/samuelchmiel/)

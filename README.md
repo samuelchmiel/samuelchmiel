@@ -1,6 +1,6 @@
 # Samuel Chmiel
 
-Solution Engineer at **[Dataedo](https://dataedo.com/)** · **CDMP Associate** (DAMA International) · Poland, remote
+Solution Engineer at **[Dataedo](https://dataedo.com/)** · Poland, remote
 
 12+ years of building software in C#/.NET, the last 4+ at Dataedo, where I build metadata and lineage connectors and work with customers on the technical side of the product. Areas: metadata management, data lineage, data quality and data governance.
 
@@ -25,18 +25,6 @@ Solution Engineer at **[Dataedo](https://dataedo.com/)** · **CDMP Associate** (
 ## Stack
 
 `C#` `.NET` `ASP.NET Core` `Angular` `TypeScript` `SQL` `PostgreSQL` `Docker` `Claude Code` `Codex` `MCP`
-
-## Certifications
-
-| | Issuer | Year |
-|---|---|---|
-| **CDMP Associate** (Data Management Fundamentals, passed at Practitioner level) | DAMA International | 2026 |
-| **10xDevs 3.0: Builder, Architect & Champion** | Przeprogramowani | 2026 |
-| **AI_devs 4: Builders** | AI_devs | 2026 |
-| **10xDevs 2.0** | Przeprogramowani | 2025 |
-| **AI_devs 3: Agents Reloaded** | AI_devs | 2025 |
-| **From Zero to Hero: REST APIs in .NET** · **Deep Dive: C#** | Dometrain | 2025 |
-| **Hacking vs. AI** · **Browser Security Model** | Sekurak Academy | 2024 |
 
 ## Community
 

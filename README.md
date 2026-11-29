@@ -4,21 +4,9 @@ Solution Engineer at **[Dataedo](https://dataedo.com/)** · Poland, remote
 
 ## What I do
 
-**Solution engineering**
-- Technical evaluations, proofs of concept, demo environments and RFP input
-- Integrations through metadata ingestion APIs for sources without a native connector
-- Multi-technology customer issues: reproduce, find the cause, ship the fix
-- Conference demos and technical Q&A: Big Data LDN 2025 & 2026 (London), Data Science Summit 2024 (Warsaw)
-
-**Software & data engineering**
-- Metadata and lineage connectors for databases, data warehouses, BI tools, ETL and orchestration platforms
-- An extensibility framework for custom connectors
-- Migrating the connector catalog to the web platform, tested in containerized QA environments
-- SaaS features in ASP.NET and Angular
-
-**Applied AI**
-- LLM APIs, RAG and AI agents, with automated evals and observability
-- Agentic development with Claude Code and Codex: clear specs, tests first, automated review and merge gates
+- **Solution engineering:** technical evaluations, proofs of concept and custom integrations
+- **Software development:** metadata and lineage connectors in C#/.NET
+- **Applied AI:** AI agents, RAG and evals; agentic development with Claude Code and Codex
 
 ## Community
 
